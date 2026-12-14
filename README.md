@@ -1,12 +1,12 @@
-# _Open Kiswahili Contemporary Version_ Aquifer Resource
+# _Biblica® Open Kiswahili Contemporary Version (Neno) 2015_ Aquifer Resource
 
 This repository (`OpenKiswahiliContemporaryVersion`) contains an Aquifer Bible resource with resource-level metadata and content files in USFM and USX formats.
 
 ## License
 
-_Open Kiswahili Contemporary Version_ © 2015 [Biblica, Inc](https://www.biblica.com/)
+_Biblica® Open Kiswahili Contemporary Version (Neno) 2015_ © 2018, 2024 [Biblica, Inc](http://www.Biblica.com/permissions)
 
-This resource is licensed under the [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) license.
+This resource is licensed under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) license.
 
 ## Word-Level Alignments
 
