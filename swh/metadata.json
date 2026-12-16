@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "",
 "resource_code": "OpenKiswahiliContemporaryVersion",
-"date_created": "2026-12-14",
+"date_created": "2026-12-16",
 "language": "swh",
 "localizations": [],
 "order": "canonical",
@@ -41,7 +41,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-12-14T10:01:57.616850"
+"dateCreated": "2026-12-16T10:20:13.390988"
 },
 "idAuthorities": {
 "aquifer": {
@@ -55,7 +55,7 @@
 "primary": {
 "aquifer": {
 "OpenKiswahiliContemporaryVersion": {
-"timestamp": "2026-12-14T10:01:57.616850"
+"timestamp": "2026-12-16T10:20:13.390988"
 }
 }
 },
@@ -32757,6 +32757,468 @@
 "REV": []
 }
 },
+"audio/01GENONEN.timing.json": {
+"mimeType": "text/json",
+"size": 303634,
+"scope": {
+"GEN": []
+}
+},
+"audio/02EXOONEN.timing.json": {
+"mimeType": "text/json",
+"size": 240334,
+"scope": {
+"EXO": []
+}
+},
+"audio/03LEVONEN.timing.json": {
+"mimeType": "text/json",
+"size": 169851,
+"scope": {
+"LEV": []
+}
+},
+"audio/04NUMONEN.timing.json": {
+"mimeType": "text/json",
+"size": 253449,
+"scope": {
+"NUM": []
+}
+},
+"audio/05DEUONEN.timing.json": {
+"mimeType": "text/json",
+"size": 190531,
+"scope": {
+"DEU": []
+}
+},
+"audio/06JOSONEN.timing.json": {
+"mimeType": "text/json",
+"size": 130932,
+"scope": {
+"JOS": []
+}
+},
+"audio/07JDGONEN.timing.json": {
+"mimeType": "text/json",
+"size": 122496,
+"scope": {
+"JDG": []
+}
+},
+"audio/08RUTONEN.timing.json": {
+"mimeType": "text/json",
+"size": 17210,
+"scope": {
+"RUT": []
+}
+},
+"audio/091SAONEN.timing.json": {
+"mimeType": "text/json",
+"size": 161562,
+"scope": {
+"1SA": []
+}
+},
+"audio/102SAONEN.timing.json": {
+"mimeType": "text/json",
+"size": 137957,
+"scope": {
+"2SA": []
+}
+},
+"audio/111KIONEN.timing.json": {
+"mimeType": "text/json",
+"size": 160305,
+"scope": {
+"1KI": []
+}
+},
+"audio/122KIONEN.timing.json": {
+"mimeType": "text/json",
+"size": 142724,
+"scope": {
+"2KI": []
+}
+},
+"audio/131CHONEN.timing.json": {
+"mimeType": "text/json",
+"size": 185944,
+"scope": {
+"1CH": []
+}
+},
+"audio/142CHONEN.timing.json": {
+"mimeType": "text/json",
+"size": 165092,
+"scope": {
+"2CH": []
+}
+},
+"audio/15EZRONEN.timing.json": {
+"mimeType": "text/json",
+"size": 55603,
+"scope": {
+"EZR": []
+}
+},
+"audio/16NEHONEN.timing.json": {
+"mimeType": "text/json",
+"size": 80273,
+"scope": {
+"NEH": []
+}
+},
+"audio/17ESTONEN.timing.json": {
+"mimeType": "text/json",
+"size": 34211,
+"scope": {
+"EST": []
+}
+},
+"audio/18JOBONEN.timing.json": {
+"mimeType": "text/json",
+"size": 213693,
+"scope": {
+"JOB": []
+}
+},
+"audio/19PSAONEN.timing.json": {
+"mimeType": "text/json",
+"size": 506063,
+"scope": {
+"PSA": []
+}
+},
+"audio/20PROONEN.timing.json": {
+"mimeType": "text/json",
+"size": 181462,
+"scope": {
+"PRO": []
+}
+},
+"audio/21ECCONEN.timing.json": {
+"mimeType": "text/json",
+"size": 45139,
+"scope": {
+"ECC": []
+}
+},
+"audio/22SNGONEN.timing.json": {
+"mimeType": "text/json",
+"size": 24254,
+"scope": {
+"SNG": []
+}
+},
+"audio/23ISAONEN.timing.json": {
+"mimeType": "text/json",
+"size": 261879,
+"scope": {
+"ISA": []
+}
+},
+"audio/24JERONEN.timing.json": {
+"mimeType": "text/json",
+"size": 272008,
+"scope": {
+"JER": []
+}
+},
+"audio/25LAMONEN.timing.json": {
+"mimeType": "text/json",
+"size": 30500,
+"scope": {
+"LAM": []
+}
+},
+"audio/26EZKONEN.timing.json": {
+"mimeType": "text/json",
+"size": 253803,
+"scope": {
+"EZK": []
+}
+},
+"audio/27DANONEN.timing.json": {
+"mimeType": "text/json",
+"size": 70689,
+"scope": {
+"DAN": []
+}
+},
+"audio/28HOSONEN.timing.json": {
+"mimeType": "text/json",
+"size": 40938,
+"scope": {
+"HOS": []
+}
+},
+"audio/29JOLONEN.timing.json": {
+"mimeType": "text/json",
+"size": 14693,
+"scope": {
+"JOL": []
+}
+},
+"audio/30AMOONEN.timing.json": {
+"mimeType": "text/json",
+"size": 29984,
+"scope": {
+"AMO": []
+}
+},
+"audio/31OBAONEN.timing.json": {
+"mimeType": "text/json",
+"size": 4367,
+"scope": {
+"OBA": []
+}
+},
+"audio/32JONONEN.timing.json": {
+"mimeType": "text/json",
+"size": 10217,
+"scope": {
+"JON": []
+}
+},
+"audio/33MICONEN.timing.json": {
+"mimeType": "text/json",
+"size": 21737,
+"scope": {
+"MIC": []
+}
+},
+"audio/34NAMONEN.timing.json": {
+"mimeType": "text/json",
+"size": 9779,
+"scope": {
+"NAM": []
+}
+},
+"audio/35HABONEN.timing.json": {
+"mimeType": "text/json",
+"size": 11480,
+"scope": {
+"HAB": []
+}
+},
+"audio/36ZEPONEN.timing.json": {
+"mimeType": "text/json",
+"size": 10913,
+"scope": {
+"ZEP": []
+}
+},
+"audio/37HAGONEN.timing.json": {
+"mimeType": "text/json",
+"size": 7829,
+"scope": {
+"HAG": []
+}
+},
+"audio/38ZECONEN.timing.json": {
+"mimeType": "text/json",
+"size": 43587,
+"scope": {
+"ZEC": []
+}
+},
+"audio/39MALONEN.timing.json": {
+"mimeType": "text/json",
+"size": 11543,
+"scope": {
+"MAL": []
+}
+},
+"audio/40MATONEN.timing.json": {
+"mimeType": "text/json",
+"size": 210338,
+"scope": {
+"MAT": []
+}
+},
+"audio/41MRKONEN.timing.json": {
+"mimeType": "text/json",
+"size": 132580,
+"scope": {
+"MRK": []
+}
+},
+"audio/42LUKONEN.timing.json": {
+"mimeType": "text/json",
+"size": 224345,
+"scope": {
+"LUK": []
+}
+},
+"audio/43JHNONEN.timing.json": {
+"mimeType": "text/json",
+"size": 171951,
+"scope": {
+"JHN": []
+}
+},
+"audio/44ACTONEN.timing.json": {
+"mimeType": "text/json",
+"size": 198115,
+"scope": {
+"ACT": []
+}
+},
+"audio/45ROMONEN.timing.json": {
+"mimeType": "text/json",
+"size": 86145,
+"scope": {
+"ROM": []
+}
+},
+"audio/461COONEN.timing.json": {
+"mimeType": "text/json",
+"size": 86959,
+"scope": {
+"1CO": []
+}
+},
+"audio/472COONEN.timing.json": {
+"mimeType": "text/json",
+"size": 52045,
+"scope": {
+"2CO": []
+}
+},
+"audio/48GALONEN.timing.json": {
+"mimeType": "text/json",
+"size": 29804,
+"scope": {
+"GAL": []
+}
+},
+"audio/49EPHONEN.timing.json": {
+"mimeType": "text/json",
+"size": 30938,
+"scope": {
+"EPH": []
+}
+},
+"audio/50PHPONEN.timing.json": {
+"mimeType": "text/json",
+"size": 20801,
+"scope": {
+"PHP": []
+}
+},
+"audio/51COLONEN.timing.json": {
+"mimeType": "text/json",
+"size": 19100,
+"scope": {
+"COL": []
+}
+},
+"audio/521THONEN.timing.json": {
+"mimeType": "text/json",
+"size": 18215,
+"scope": {
+"1TH": []
+}
+},
+"audio/532THONEN.timing.json": {
+"mimeType": "text/json",
+"size": 9779,
+"scope": {
+"2TH": []
+}
+},
+"audio/541TIONEN.timing.json": {
+"mimeType": "text/json",
+"size": 23000,
+"scope": {
+"1TI": []
+}
+},
+"audio/552TIONEN.timing.json": {
+"mimeType": "text/json",
+"size": 16832,
+"scope": {
+"2TI": []
+}
+},
+"audio/56TITONEN.timing.json": {
+"mimeType": "text/json",
+"size": 9590,
+"scope": {
+"TIT": []
+}
+},
+"audio/57PHMONEN.timing.json": {
+"mimeType": "text/json",
+"size": 5123,
+"scope": {
+"PHM": []
+}
+},
+"audio/58HEBONEN.timing.json": {
+"mimeType": "text/json",
+"size": 60786,
+"scope": {
+"HEB": []
+}
+},
+"audio/59JASONEN.timing.json": {
+"mimeType": "text/json",
+"size": 21806,
+"scope": {
+"JAS": []
+}
+},
+"audio/601PEONEN.timing.json": {
+"mimeType": "text/json",
+"size": 21239,
+"scope": {
+"1PE": []
+}
+},
+"audio/612PEONEN.timing.json": {
+"mimeType": "text/json",
+"size": 12425,
+"scope": {
+"2PE": []
+}
+},
+"audio/621JNONEN.timing.json": {
+"mimeType": "text/json",
+"size": 21239,
+"scope": {
+"1JN": []
+}
+},
+"audio/632JNONEN.timing.json": {
+"mimeType": "text/json",
+"size": 2855,
+"scope": {
+"2JN": []
+}
+},
+"audio/643JNONEN.timing.json": {
+"mimeType": "text/json",
+"size": 3233,
+"scope": {
+"3JN": []
+}
+},
+"audio/65JUDONEN.timing.json": {
+"mimeType": "text/json",
+"size": 5123,
+"scope": {
+"JUD": []
+}
+},
+"audio/66REVONEN.timing.json": {
+"mimeType": "text/json",
+"size": 82224,
+"scope": {
+"REV": []
+}
+},
 "alignments/json/01-001.alignment.json": {
 "mimeType": "text/json",
 "size": 103353,
@@ -44831,6 +45293,9 @@
 "licenses": [
 {
 "url": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en"
 }
 ],
 "shortStatements": [
@@ -44843,6 +45308,11 @@
 "statement": "<p>Biblica® Toleo Wazi la Neno: Biblia Takatifu™ © 2018, 2024 Biblica, Inc",
 "mimetype": "text/html",
 "lang": "sw"
+},
+{
+"statement": "<p>Audio: © 2013 Biblica, Inc.. Licensed under CC BY-SA 4.0.</p>",
+"mimetype": "text/html",
+"lang": "en"
 }
 ]
 }

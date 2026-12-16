@@ -16,6 +16,12 @@ _Word-Level Alignments_ © 2026 [Mission Mutual](https://missionmutual.org)
 
 This alignment data is licensed under [CC BY-SA 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en).
 
+## Audio
+
+© 2013 Biblica, Inc.. Licensed under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) license.
+
+Verse timings for all chapters were created by forced alignment with [eddiegulay/wav2vec2-large-xlsr-mvc-swahili](https://huggingface.co/eddiegulay/wav2vec2-large-xlsr-mvc-swahili) (Apache-2.0, revision `fc0d824e`), not placed by hand.
+
 ## Structure
 
 The repository is organized by language codes, with each language folder containing USFM and USX content files.
